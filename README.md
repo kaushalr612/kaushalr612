@@ -54,15 +54,6 @@ A six-page Power BI dashboard built around **150K Delhi-NCR ride bookings from 2
 
 **Data Skills:** Data Cleaning · Data Modeling · DAX · KPI Reporting · Dashboard Design · Exploratory Analysis · Business Insights
 
-## GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kaushalr612&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaushalr612&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ## Let's Connect
 
 I am open to opportunities and collaborations in **data analysis, business intelligence, and dashboard development**.
